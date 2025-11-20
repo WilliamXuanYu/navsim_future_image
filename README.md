@@ -74,7 +74,7 @@ python scripts/build_future_video_manifest.py \
 
 训练世界模型时，可根据 `abs_data_path` 直接读取未来帧，将 `delta_time_s` 看作与当前帧的时间差。若未来帧不足（例如场景接近结尾），`available_future_frames` 会小于请求长度，可自行决定是否丢弃或补齐。
 
-## 4. 与训练管线集成
+## 4. 与训练pipeline集成
 
 1. 使用现有 `SceneLoader` 读取 NAVSIM 场景，得到历史输入。
 2. 根据场景 token 查找 manifest，获取未来帧路径。
